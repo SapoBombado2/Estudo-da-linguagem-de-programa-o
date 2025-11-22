@@ -1,0 +1,303 @@
+[
+{
+    "nome": "Go",
+    "descricao": "Linguagem de programação compilada, tipada estaticamente, desenvolvida pelo Google, focada em eficiência e concorrência.",
+    "data_criacao": "2009",
+    "link": "https://go.dev/",
+    "tags": [
+    "linguagem de programação",
+    "backend",
+    "sistemas",
+    "concorrência"
+    ]},
+{
+    "nome": "TypeScript",
+    "descricao": "Superset do JavaScript que adiciona tipagem estática opcional, compilando para JavaScript puro. Desenvolvido e mantido pela Microsoft.",
+    "data_criacao": "2012",
+    "link": "https://www.typescriptlang.org/",
+    "tags": [
+    "linguagem de programação",
+    "frontend",
+    "backend",
+    "tipagem estática"
+    ]
+  },
+  {
+    "nome": "Rust",
+    "descricao": "Linguagem de programação que se concentra em segurança, velocidade e concorrência, oferecendo garantias de segurança de memória sem um coletor de lixo.",
+    "data_criacao": "2010",
+    "link": "https://www.rust-lang.org/",
+    "tags": [
+      "linguagem de programação",
+      "sistemas",
+      "performance",
+      "webassembly"
+    ]
+  },
+  {
+    "nome": "Kotlin",
+    "descricao": "Linguagem de programação moderna e pragmática, totalmente interoperável com Java e amplamente utilizada para desenvolvimento Android e backend.",
+    "data_criacao": "2011",
+    "link": "https://kotlinlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "android",
+      "jvm",
+      "backend"
+    ]
+  },
+  {
+    "nome": "Swift",
+    "descricao": "Linguagem de programação poderosa e intuitiva desenvolvida pela Apple para criar aplicativos para iOS, macOS, watchOS e tvOS.",
+    "data_criacao": "2014",
+    "link": "https://www.swift.org/",
+    "tags": [
+      "linguagem de programação",
+      "mobile",
+      "apple",
+      "ios"
+    ]
+  },
+  {
+    "nome": "React Native",
+    "descricao": "Framework que permite construir aplicativos móveis nativos multiplataforma usando o React e JavaScript.",
+    "data_criacao": "2015",
+    "link": "https://reactnative.dev/",
+    "tags": [
+      "framework",
+      "mobile",
+      "multiplataforma",
+      "frontend"
+    ]
+  },
+  {
+    "nome": "Angular",
+    "descricao": "Framework de código aberto mantido pelo Google para construir grandes aplicações de página única (SPA) complexas.",
+    "data_criacao": "2016",
+    "link": "https://angular.io/",
+    "tags": [
+      "framework",
+      "frontend",
+      "google",
+      "spa"
+    ]
+  },
+  {
+    "nome": "Vue.js",
+    "descricao": "Framework progressivo para a construção de interfaces de usuário, conhecido por sua simplicidade e curva de aprendizado suave.",
+    "data_criacao": "2014",
+    "link": "https://vuejs.org/",
+    "tags": [
+      "framework",
+      "frontend",
+      "ui",
+      "componentes"
+    ]
+  },
+  {
+    "nome": "Next.js",
+    "descricao": "Framework React full-stack que permite Server-Side Rendering (SSR) e Static Site Generation (SSG), otimizado para produção.",
+    "data_criacao": "2016",
+    "link": "https://nextjs.org/",
+    "tags": [
+      "framework",
+      "react",
+      "full-stack",
+      "ssr",
+      "frontend"
+    ]
+  },
+  {
+    "nome": "Svelte",
+    "descricao": "Compilador que transforma componentes em código JavaScript eficiente no tempo de construção, eliminando a necessidade de um framework pesado no navegador.",
+    "data_criacao": "2016",
+    "link": "https://svelte.dev/",
+    "tags": [
+      "framework",
+      "compilador",
+      "frontend",
+      "performance"
+    ]
+  },
+  {
+    "nome": "PostgreSQL",
+    "descricao": "Sistema de gerenciamento de banco de dados relacional (SQL) objeto-relacional de código aberto, conhecido por sua robustez e conformidade com padrões.",
+    "data_criacao": "1996",
+    "link": "https://www.postgresql.org/",
+    "tags": [
+      "banco de dados",
+      "relacional",
+      "sql",
+      "opensource"
+    ]
+  },
+  {
+    "nome": "MongoDB",
+    "descricao": "Banco de dados NoSQL baseado em documentos, conhecido por sua flexibilidade e escalabilidade horizontal.",
+    "data_criacao": "2009",
+    "link": "https://www.mongodb.com/",
+    "tags": [
+      "banco de dados",
+      "nosql",
+      "documento",
+      "escalabilidade"
+    ]
+  },
+  {
+    "nome": "Redis",
+    "descricao": "Estrutura de dados em memória, utilizada principalmente como cache, message broker e banco de dados de alto desempenho.",
+    "data_criacao": "2009",
+    "link": "https://redis.io/",
+    "tags": [
+      "banco de dados",
+      "nosql",
+      "cache",
+      "in-memory"
+    ]
+  },
+  {
+    "nome": "Docker",
+    "descricao": "Plataforma que facilita o desenvolvimento, implantação e execução de aplicações usando contêineres.",
+    "data_criacao": "2013",
+    "link": "https://www.docker.com/",
+    "tags": [
+      "ferramenta",
+      "devops",
+      "containerização",
+      "infraestrutura"
+    ]
+  },
+  {
+    "nome": "Kubernetes",
+    "descricao": "Sistema de orquestração de contêineres de código aberto, originalmente projetado pelo Google para automatizar a implantação e o gerenciamento de aplicações.",
+    "data_criacao": "2014",
+    "link": "https://kubernetes.io/",
+    "tags": [
+      "orquestração",
+      "devops",
+      "cloud",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "Terraform",
+    "descricao": "Ferramenta de Infraestrutura como Código (IaC) que permite definir e provisionar recursos de infraestrutura de forma declarativa e imutável.",
+    "data_criacao": "2014",
+    "link": "https://www.terraform.io/",
+    "tags": [
+      "iac",
+      "devops",
+      "infraestrutura",
+      "hashicorp"
+    ]
+  },
+  {
+    "nome": "GraphQL",
+    "descricao": "Linguagem de consulta de dados para APIs, oferecendo uma forma mais eficiente de buscar dados, permitindo que o cliente defina exatamente o que precisa.",
+    "data_criacao": "2015",
+    "link": "https://graphql.org/",
+    "tags": [
+      "api",
+      "protocolo",
+      "frontend",
+      "backend"
+    ]
+  },
+  {
+    "nome": "gRPC",
+    "descricao": "Framework de chamada de procedimento remoto (RPC) de alto desempenho e código aberto, que utiliza Protocol Buffers para serialização.",
+    "data_criacao": "2015",
+    "link": "https://grpc.io/",
+    "tags": [
+      "rpc",
+      "microsserviços",
+      "comunicação",
+      "performance"
+    ]
+  },
+  {
+    "nome": "Apache Kafka",
+    "descricao": "Plataforma de streaming de eventos distribuída que permite publicar, assinar, armazenar e processar fluxos de registros em tempo real.",
+    "data_criacao": "2011",
+    "link": "https://kafka.apache.org/",
+    "tags": [
+      "streaming",
+      "mensageria",
+      "distribuído",
+      "big data"
+    ]
+  },
+  {
+    "nome": "Elasticsearch",
+    "descricao": "Motor de busca e análise distribuído, RESTful, que armazena dados de forma não estruturada, usado para logging, métricas e pesquisa full-text.",
+    "data_criacao": "2010",
+    "link": "https://www.elastic.co/",
+    "tags": [
+      "motor de busca",
+      "banco de dados",
+      "log",
+      "analytics"
+    ]
+  },
+  {
+    "nome": "TensorFlow",
+    "descricao": "Biblioteca de código aberto para computação numérica e aprendizado de máquina em larga escala, desenvolvida pelo Google.",
+    "data_criacao": "2015",
+    "link": "https://www.tensorflow.org/",
+    "tags": [
+      "machine learning",
+      "inteligência artificial",
+      "biblioteca",
+      "deep learning"
+    ]
+  },
+  {
+    "nome": "PyTorch",
+    "descricao": "Framework de código aberto para aprendizado de máquina, conhecido por seu dinamismo e facilidade de uso em pesquisa e produção.",
+    "data_criacao": "2016",
+    "link": "https://pytorch.org/",
+    "tags": [
+      "machine learning",
+      "deep learning",
+      "biblioteca",
+      "inteligência artificial"
+    ]
+  },
+  {
+    "nome": "Prisma",
+    "descricao": "Toolkit moderno para banco de dados que inclui um ORM (Object-Relational Mapper) e um esquema de migração para Node.js e TypeScript.",
+    "data_criacao": "2018",
+    "link": "https://www.prisma.io/",
+    "tags": [
+      "orm",
+      "ferramenta",
+      "backend",
+      "banco de dados"
+    ]
+  },
+  {
+    "nome": "Tailwind CSS",
+    "descricao": "Framework CSS utilitário que permite construir designs rapidamente, aplicando classes diretamente no HTML.",
+    "data_criacao": "2017",
+    "link": "https://tailwindcss.com/",
+    "tags": [
+      "framework",
+      "css",
+      "frontend",
+      "design"
+    ]
+  },
+  {
+    "nome": "Nginx",
+    "descricao": "Servidor web de alto desempenho, proxy reverso, balanceador de carga e cache HTTP.",
+    "data_criacao": "2004",
+    "link": "https://www.nginx.com/",
+    "tags": [
+      "servidor web",
+      "infraestrutura",
+      "devops",
+      "proxy reverso",
+      "performance"
+    ]
+  }
+]
